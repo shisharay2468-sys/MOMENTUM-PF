@@ -204,6 +204,7 @@
   "buyable": [
     "AARTIDRUGS.NS",
     "AARTIPHARM.NS",
+    "ABDL.NS",
     "ACE.NS",
     "ACUTAAS.NS",
     "AETHER.NS",
@@ -213,8 +214,10 @@
     "ANURAS.NS",
     "APLLTD.NS",
     "ASAHIINDIA.NS",
-    "BANCOINDIA.NS",
+    "AVTNPL.NS",
     "BEML.NS",
-    "DBOL.NS"
+    "CRAFTSMAN.NS",
+    "DBOL.NS",
+    "DHANBANK.NS"
   ]
 }
