@@ -203,9 +203,9 @@
   ],
   "buyable": [
     "AARTIDRUGS.NS",
-    "AARTIPHARM.NS",
     "ACE.NS",
     "AETHER.NS",
+    "AGARWALEYE.NS",
     "ALICON.NS",
     "ANANDRATHI.NS",
     "ANGELONE.NS",
@@ -213,8 +213,9 @@
     "ANURAS.NS",
     "APLLTD.NS",
     "ASAHIINDIA.NS",
+    "BEML.NS",
     "CRAFTSMAN.NS",
     "CYIENT.NS",
-    "DBOL.NS"
+    "DOMS.NS"
   ]
 }
