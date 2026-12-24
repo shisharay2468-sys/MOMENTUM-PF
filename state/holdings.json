@@ -20,11 +20,6 @@
       "entry_date": "2026-10-23",
       "weight": 0.06785714285714285
     },
-    "BLUSPRING.NS": {
-      "entry_price": 154.25999450683594,
-      "entry_date": "2026-10-27",
-      "weight": 0.05277777777777777
-    },
     "AARTIPHARM.NS": {
       "entry_price": 1015.9000244140625,
       "entry_date": "2026-11-19",
@@ -49,9 +44,24 @@
       "entry_price": 11769.0,
       "entry_date": "2026-11-27",
       "weight": 0.095
+    },
+    "ARIS.NS": {
+      "entry_price": 207.42999267578125,
+      "entry_date": "2026-12-25",
+      "weight": 0.07916666666666666
+    },
+    "AARTIDRUGS.NS": {
+      "entry_price": 533.4500122070312,
+      "entry_date": "2026-12-25",
+      "weight": 0.07916666666666666
+    },
+    "DATAPATTNS.NS": {
+      "entry_price": 5217.60009765625,
+      "entry_date": "2026-12-25",
+      "weight": 0.07916666666666666
     }
   },
-  "last_rebalance": "2026-11-27",
+  "last_rebalance": "2026-12-25",
   "history": [
     {
       "date": "2026-09-08",
@@ -199,21 +209,33 @@
       "sold": [
         "BHAGERIA"
       ]
+    },
+    {
+      "date": "2026-12-25",
+      "bought": [
+        "ARIS",
+        "AARTIDRUGS",
+        "DATAPATTNS"
+      ],
+      "sold": [
+        "BLUSPRING"
+      ]
     }
   ],
   "buyable": [
     "AARTIDRUGS.NS",
     "AARTIPHARM.NS",
+    "ABDL.NS",
     "AETHER.NS",
+    "AGARWALEYE.NS",
     "AKUMS.NS",
-    "ALICON.NS",
     "ANANDRATHI.NS",
     "APLLTD.NS",
+    "ARIS.NS",
     "ASAHIINDIA.NS",
     "BBOX.NS",
     "BEML.NS",
     "CRAFTSMAN.NS",
-    "CYIENT.NS",
-    "DBOL.NS"
+    "DATAPATTNS.NS"
   ]
 }
