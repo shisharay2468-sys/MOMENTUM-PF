@@ -225,20 +225,22 @@
   "buyable": [
     "AARTIDRUGS.NS",
     "AARTIPHARM.NS",
-    "ABDL.NS",
+    "AEGISLOG.NS",
     "AETHER.NS",
     "AGARWALEYE.NS",
+    "AJAXENGG.NS",
     "AKUMS.NS",
+    "ALICON.NS",
     "ANANDRATHI.NS",
     "APLLTD.NS",
-    "ARIS.NS",
     "ASTRAMICRO.NS",
     "BEML.NS",
     "BLSE.NS",
     "CARRARO.NS",
+    "CENTUM.NS",
     "CRAFTSMAN.NS",
     "CYIENT.NS",
     "DATAPATTNS.NS",
-    "DBOL.NS"
+    "DIFFNKG.NS"
   ]
 }
