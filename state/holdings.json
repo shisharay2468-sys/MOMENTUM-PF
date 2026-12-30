@@ -30,11 +30,6 @@
       "entry_date": "2026-11-19",
       "weight": 0.11875
     },
-    "CNL.NS": {
-      "entry_price": 1351.699951171875,
-      "entry_date": "2026-11-27",
-      "weight": 0.095
-    },
     "APLLTD.NS": {
       "entry_price": 1030.449951171875,
       "entry_date": "2026-11-27",
@@ -45,11 +40,6 @@
       "entry_date": "2026-11-27",
       "weight": 0.095
     },
-    "ARIS.NS": {
-      "entry_price": 207.42999267578125,
-      "entry_date": "2026-12-25",
-      "weight": 0.07916666666666666
-    },
     "AARTIDRUGS.NS": {
       "entry_price": 533.4500122070312,
       "entry_date": "2026-12-25",
@@ -59,9 +49,24 @@
       "entry_price": 5217.60009765625,
       "entry_date": "2026-12-25",
       "weight": 0.07916666666666666
+    },
+    "CENTUM.NS": {
+      "entry_price": 5144.7998046875,
+      "entry_date": "2026-12-31",
+      "weight": 0.07307692307692308
+    },
+    "BLSE.NS": {
+      "entry_price": 177.99000549316406,
+      "entry_date": "2026-12-31",
+      "weight": 0.07307692307692308
+    },
+    "AKUMS.NS": {
+      "entry_price": 956.9000244140625,
+      "entry_date": "2026-12-31",
+      "weight": 0.07307692307692308
     }
   },
-  "last_rebalance": "2026-12-25",
+  "last_rebalance": "2026-12-31",
   "history": [
     {
       "date": "2026-09-08",
@@ -220,27 +225,34 @@
       "sold": [
         "BLUSPRING"
       ]
+    },
+    {
+      "date": "2026-12-31",
+      "bought": [
+        "CENTUM",
+        "BLSE",
+        "AKUMS"
+      ],
+      "sold": [
+        "CNL",
+        "ARIS"
+      ]
     }
   ],
   "buyable": [
     "AARTIDRUGS.NS",
     "AARTIPHARM.NS",
-    "AEGISLOG.NS",
-    "AETHER.NS",
+    "ABDL.NS",
     "AGARWALEYE.NS",
-    "AJAXENGG.NS",
     "AKUMS.NS",
     "ALICON.NS",
     "ANANDRATHI.NS",
+    "ANGELONE.NS",
     "APLLTD.NS",
-    "ASTRAMICRO.NS",
     "BEML.NS",
     "BLSE.NS",
-    "CARRARO.NS",
     "CENTUM.NS",
     "CRAFTSMAN.NS",
-    "CYIENT.NS",
-    "DATAPATTNS.NS",
-    "DIFFNKG.NS"
+    "CYIENT.NS"
   ]
 }
